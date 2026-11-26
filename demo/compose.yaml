@@ -1,0 +1,19 @@
+name: taka10-demo
+services:
+  attention-demo:
+    build:
+      context: ..
+      dockerfile: demo/Dockerfile
+    image: taka10-attention-demo:latest
+    container_name: taka10-attention-demo
+    ports:
+      - "127.0.0.1:8501:8501"   # only reachable from this Mac
+    read_only: true
+    tmpfs:
+      - /tmp:size=256m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    mem_limit: 4g
+    restart: "no"

@@ -1,0 +1,11 @@
+# Whitelist: only what the attention demo image needs. Data/, artifacts/, models/ stay out.
+*
+!src/
+!configs/
+!mappings/
+!demo/
+!models/ember_hybrid3_sigstatic_nodrop_34k_d64_seed42_e15_conformal.pt
+**/__pycache__
+**/*.pyc
+.env
+KEY_Secert.txt

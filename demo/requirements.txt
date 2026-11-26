@@ -1,0 +1,9 @@
+# Versions pinned to the project .venv so the container reproduces local scores.
+torch==2.15.0
+numpy==2.4.6
+pandas==3.1.0
+plotly==7.1.0
+streamlit==1.66.1
+networkx==3.6.1
+PyYAML==6.0.3
+py-tlsh==5.0.0
