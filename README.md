@@ -73,7 +73,7 @@ Biến thể [relation-value attention](docs/relation-value-attention.md) bổ s
 
 ## Tái lập kết quả chính (14/11/2026)
 
-Báo cáo: [docs/report/TAKA10_bao_cao.pdf](docs/report/TAKA10_bao_cao.pdf) (bản Word cùng thư mục). Nguồn slide: [docs/presentation/slides](docs/presentation/slides). Số liệu tóm tắt: [docs/results/20261113](docs/results/20261113). Trạng thái và bước tiếp theo: [docs/CLAUDE_CODE_HANDOFF.md](docs/CLAUDE_CODE_HANDOFF.md).
+Báo cáo cuối: [final/250202013_TAKA10_BAOCAO.pdf](final/250202013_TAKA10_BAOCAO.pdf). Slide cuối: [final/250202013_TAKA10_Slide.pptx](final/250202013_TAKA10_Slide.pptx). Số liệu tóm tắt: [docs/results/20261113](docs/results/20261113).
 
 Môi trường: macOS arm64, `uv` + `.venv`, chạy mọi lệnh với `PYTHONPATH=src`. Cài thêm `scikit-learn` và `py-tlsh` (extras `classical`, `fuzzy`). Dữ liệu thô không nằm trong git; checksum ở `configs/winmet.lock.json` và `configs/external_datasets.lock.json`.
 
